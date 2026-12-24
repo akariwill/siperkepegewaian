@@ -1,0 +1,345 @@
+Kode template	File	Token	Sumber aktual
+KP	01_Kenaikan_Pangkat.docx	employee_employment_status	employees.employment_status enum label
+KP	01_Kenaikan_Pangkat.docx	employee_name	employees.name
+KP	01_Kenaikan_Pangkat.docx	employee_nip	employees.nip
+KP	01_Kenaikan_Pangkat.docx	employee_position	employees.position_id -> positions.name
+KP	01_Kenaikan_Pangkat.docx	employee_rank	employees.rank
+KP	01_Kenaikan_Pangkat.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+KP	01_Kenaikan_Pangkat.docx	letter_number	letters.number (input surat)
+KP	01_Kenaikan_Pangkat.docx	letter_subject	letters.subject (default proposals.subject)
+KP	01_Kenaikan_Pangkat.docx	promotion_period_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KP	01_Kenaikan_Pangkat.docx	promotion_type	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KP	01_Kenaikan_Pangkat.docx	proposal_description	proposals.description
+KP	01_Kenaikan_Pangkat.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+KP	01_Kenaikan_Pangkat.docx	proposal_reference_number	proposals.reference_number
+KP	01_Kenaikan_Pangkat.docx	proposed_effective_date	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KP	01_Kenaikan_Pangkat.docx	proposed_rank	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KP	01_Kenaikan_Pangkat.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KP	01_Kenaikan_Pangkat.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KP	01_Kenaikan_Pangkat.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KP	01_Kenaikan_Pangkat.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KP	01_Kenaikan_Pangkat.docx	signer_capacity	authority_assignments.capacity
+KP	01_Kenaikan_Pangkat.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+KP	01_Kenaikan_Pangkat.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+KP	01_Kenaikan_Pangkat.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+KP	01_Kenaikan_Pangkat.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+KP	01_Kenaikan_Pangkat.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	employee_employment_status	employees.employment_status enum label
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	employee_name	employees.name
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	employee_nip	employees.nip
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	employee_position	employees.position_id -> positions.name
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	employee_rank	employees.rank
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	last_basic_salary	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	last_kgb_tmt	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	letter_number	letters.number (input surat)
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	letter_subject	letters.subject (default proposals.subject)
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	masa_kerja_golongan	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	proposal_description	proposals.description
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	proposal_reference_number	proposals.reference_number
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	proposed_kgb_tmt	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	signer_capacity	authority_assignments.capacity
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+KGB	02_Kenaikan_Gaji_Berkala_KGB.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+MUTASI	03_Mutasi_Perpindahan.docx	destination_position_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+MUTASI	03_Mutasi_Perpindahan.docx	destination_unit_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+MUTASI	03_Mutasi_Perpindahan.docx	employee_employment_status	employees.employment_status enum label
+MUTASI	03_Mutasi_Perpindahan.docx	employee_name	employees.name
+MUTASI	03_Mutasi_Perpindahan.docx	employee_nip	employees.nip
+MUTASI	03_Mutasi_Perpindahan.docx	employee_position	employees.position_id -> positions.name
+MUTASI	03_Mutasi_Perpindahan.docx	employee_rank	employees.rank
+MUTASI	03_Mutasi_Perpindahan.docx	employee_work_unit	employees.work_unit_id -> work_units.name (master saat ini)
+MUTASI	03_Mutasi_Perpindahan.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+MUTASI	03_Mutasi_Perpindahan.docx	letter_number	letters.number (input surat)
+MUTASI	03_Mutasi_Perpindahan.docx	letter_subject	letters.subject (default proposals.subject)
+MUTASI	03_Mutasi_Perpindahan.docx	mutation_effective_date	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+MUTASI	03_Mutasi_Perpindahan.docx	mutation_type	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+MUTASI	03_Mutasi_Perpindahan.docx	proposal_description	proposals.description
+MUTASI	03_Mutasi_Perpindahan.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+MUTASI	03_Mutasi_Perpindahan.docx	proposal_reference_number	proposals.reference_number
+MUTASI	03_Mutasi_Perpindahan.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+MUTASI	03_Mutasi_Perpindahan.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+MUTASI	03_Mutasi_Perpindahan.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+MUTASI	03_Mutasi_Perpindahan.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+MUTASI	03_Mutasi_Perpindahan.docx	signer_capacity	authority_assignments.capacity
+MUTASI	03_Mutasi_Perpindahan.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+MUTASI	03_Mutasi_Perpindahan.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+MUTASI	03_Mutasi_Perpindahan.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+MUTASI	03_Mutasi_Perpindahan.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+MUTASI	03_Mutasi_Perpindahan.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+JABATAN	04_Jabatan.docx	employee_employment_status	employees.employment_status enum label
+JABATAN	04_Jabatan.docx	employee_name	employees.name
+JABATAN	04_Jabatan.docx	employee_nip	employees.nip
+JABATAN	04_Jabatan.docx	employee_position	employees.position_id -> positions.name
+JABATAN	04_Jabatan.docx	employee_rank	employees.rank
+JABATAN	04_Jabatan.docx	employee_work_unit	employees.work_unit_id -> work_units.name (master saat ini)
+JABATAN	04_Jabatan.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+JABATAN	04_Jabatan.docx	letter_number	letters.number (input surat)
+JABATAN	04_Jabatan.docx	letter_subject	letters.subject (default proposals.subject)
+JABATAN	04_Jabatan.docx	position_action	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+JABATAN	04_Jabatan.docx	position_effective_date	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+JABATAN	04_Jabatan.docx	proposal_description	proposals.description
+JABATAN	04_Jabatan.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+JABATAN	04_Jabatan.docx	proposal_reference_number	proposals.reference_number
+JABATAN	04_Jabatan.docx	proposed_position_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+JABATAN	04_Jabatan.docx	proposed_work_unit_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+JABATAN	04_Jabatan.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+JABATAN	04_Jabatan.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+JABATAN	04_Jabatan.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+JABATAN	04_Jabatan.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+JABATAN	04_Jabatan.docx	signer_capacity	authority_assignments.capacity
+JABATAN	04_Jabatan.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+JABATAN	04_Jabatan.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+JABATAN	04_Jabatan.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+JABATAN	04_Jabatan.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+JABATAN	04_Jabatan.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	academic_title	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	diploma_number	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	education_level	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	employee_employment_status	employees.employment_status enum label
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	employee_name	employees.name
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	employee_nip	employees.nip
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	employee_position	employees.position_id -> positions.name
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	employee_rank	employees.rank
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	graduation_date	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	institution_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	letter_number	letters.number (input surat)
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	letter_subject	letters.subject (default proposals.subject)
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	proposal_description	proposals.description
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	proposal_reference_number	proposals.reference_number
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	signer_capacity	authority_assignments.capacity
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	study_program	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+GELAR	05_Penyesuaian_Ijazah_Gelar.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	employee_employment_status	employees.employment_status enum label
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	employee_name	employees.name
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	employee_nip	employees.nip
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	employee_position	employees.position_id -> positions.name
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	employee_rank	employees.rank
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	letter_number	letters.number (input surat)
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	letter_subject	letters.subject (default proposals.subject)
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	proposal_description	proposals.description
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	proposal_reference_number	proposals.reference_number
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	signer_capacity	authority_assignments.capacity
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	study_end_date	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	study_funding_source	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	study_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	study_level	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	study_program	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	study_start_date	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+TUGAS-BELAJAR	06_Tugas_Belajar.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+IZIN-BELAJAR	07_Izin_Belajar.docx	employee_employment_status	employees.employment_status enum label
+IZIN-BELAJAR	07_Izin_Belajar.docx	employee_name	employees.name
+IZIN-BELAJAR	07_Izin_Belajar.docx	employee_nip	employees.nip
+IZIN-BELAJAR	07_Izin_Belajar.docx	employee_position	employees.position_id -> positions.name
+IZIN-BELAJAR	07_Izin_Belajar.docx	employee_rank	employees.rank
+IZIN-BELAJAR	07_Izin_Belajar.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+IZIN-BELAJAR	07_Izin_Belajar.docx	letter_number	letters.number (input surat)
+IZIN-BELAJAR	07_Izin_Belajar.docx	letter_subject	letters.subject (default proposals.subject)
+IZIN-BELAJAR	07_Izin_Belajar.docx	proposal_description	proposals.description
+IZIN-BELAJAR	07_Izin_Belajar.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+IZIN-BELAJAR	07_Izin_Belajar.docx	proposal_reference_number	proposals.reference_number
+IZIN-BELAJAR	07_Izin_Belajar.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	signer_capacity	authority_assignments.capacity
+IZIN-BELAJAR	07_Izin_Belajar.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+IZIN-BELAJAR	07_Izin_Belajar.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+IZIN-BELAJAR	07_Izin_Belajar.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+IZIN-BELAJAR	07_Izin_Belajar.docx	study_end_date	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	study_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	study_level	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	study_program	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	study_schedule	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	study_start_date	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+IZIN-BELAJAR	07_Izin_Belajar.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+IZIN-BELAJAR	07_Izin_Belajar.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+CUTI	08_Cuti.docx	approval_capacity	approvals.capacity; latest id untuk proposal
+CUTI	08_Cuti.docx	approval_decided_at	approvals.decided_at; latest id untuk proposal
+CUTI	08_Cuti.docx	approval_decision	approvals.decision (enum label); latest id untuk proposal
+CUTI	08_Cuti.docx	approval_official_name	approvals.official_name; latest id untuk proposal
+CUTI	08_Cuti.docx	approval_official_position	approvals.official_position; latest id untuk proposal
+CUTI	08_Cuti.docx	employee_employment_status	employees.employment_status enum label
+CUTI	08_Cuti.docx	employee_name	employees.name
+CUTI	08_Cuti.docx	employee_nip	employees.nip
+CUTI	08_Cuti.docx	employee_position	employees.position_id -> positions.name
+CUTI	08_Cuti.docx	employee_rank	employees.rank
+CUTI	08_Cuti.docx	leave_address_during_leave	leave_requests.address_during_leave (proposal_id sama)
+CUTI	08_Cuti.docx	leave_duration_days	leave_requests.duration_days (tersimpan) (proposal_id sama)
+CUTI	08_Cuti.docx	leave_end_date	leave_requests.end_date (proposal_id sama)
+CUTI	08_Cuti.docx	leave_reason	leave_requests.reason (proposal_id sama)
+CUTI	08_Cuti.docx	leave_start_date	leave_requests.start_date (proposal_id sama)
+CUTI	08_Cuti.docx	leave_type_name	leave_requests.leave_type_id -> leave_types.name (proposal_id sama)
+CUTI	08_Cuti.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+CUTI	08_Cuti.docx	letter_number	letters.number (input surat)
+CUTI	08_Cuti.docx	letter_subject	letters.subject (default proposals.subject)
+CUTI	08_Cuti.docx	proposal_description	proposals.description
+CUTI	08_Cuti.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+CUTI	08_Cuti.docx	proposal_reference_number	proposals.reference_number
+CUTI	08_Cuti.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+CUTI	08_Cuti.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+CUTI	08_Cuti.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+CUTI	08_Cuti.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+CUTI	08_Cuti.docx	signer_capacity	authority_assignments.capacity
+CUTI	08_Cuti.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+CUTI	08_Cuti.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+CUTI	08_Cuti.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+CUTI	08_Cuti.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+CUTI	08_Cuti.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	assessment_date	performance_assessments.assessment_date (employee_id sama, record dipilih)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	assessment_predicate	performance_assessments.predicate (employee_id sama, record dipilih)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	assessment_score	performance_assessments.score (employee_id sama, record dipilih)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	assessment_status	performance_assessments.status verified (employee_id sama, record dipilih)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	assessment_year	performance_assessments.assessment_year (employee_id sama, record dipilih)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	assessor_name	performance_assessments.assessor_name atau assessor_employee_id -> employees.name (employee_id sama, record dipilih)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	employee_employment_status	employees.employment_status enum label
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	employee_name	employees.name
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	employee_nip	employees.nip
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	employee_position	employees.position_id -> positions.name
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	employee_rank	employees.rank
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	letter_number	letters.number (input surat)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	letter_subject	letters.subject (default proposals.subject)
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	proposal_description	proposals.description
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	proposal_reference_number	proposals.reference_number
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	signer_capacity	authority_assignments.capacity
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+PENILAIAN-KINERJA	09_Penilaian_Kinerja.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+PENSIUN	10_Pensiun.docx	employee_employment_status	employees.employment_status enum label
+PENSIUN	10_Pensiun.docx	employee_name	employees.name
+PENSIUN	10_Pensiun.docx	employee_nip	employees.nip
+PENSIUN	10_Pensiun.docx	employee_position	employees.position_id -> positions.name
+PENSIUN	10_Pensiun.docx	employee_rank	employees.rank
+PENSIUN	10_Pensiun.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+PENSIUN	10_Pensiun.docx	letter_number	letters.number (input surat)
+PENSIUN	10_Pensiun.docx	letter_subject	letters.subject (default proposals.subject)
+PENSIUN	10_Pensiun.docx	proposal_description	proposals.description
+PENSIUN	10_Pensiun.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+PENSIUN	10_Pensiun.docx	proposal_reference_number	proposals.reference_number
+PENSIUN	10_Pensiun.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENSIUN	10_Pensiun.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENSIUN	10_Pensiun.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENSIUN	10_Pensiun.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENSIUN	10_Pensiun.docx	retirement_basis	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENSIUN	10_Pensiun.docx	retirement_notes	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENSIUN	10_Pensiun.docx	retirement_tmt	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENSIUN	10_Pensiun.docx	retirement_type	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENSIUN	10_Pensiun.docx	signer_capacity	authority_assignments.capacity
+PENSIUN	10_Pensiun.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+PENSIUN	10_Pensiun.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+PENSIUN	10_Pensiun.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+PENSIUN	10_Pensiun.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+PENSIUN	10_Pensiun.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+PENGHARGAAN	11_Penghargaan.docx	achievement_description	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENGHARGAAN	11_Penghargaan.docx	achievement_period	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENGHARGAAN	11_Penghargaan.docx	award_basis	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENGHARGAAN	11_Penghargaan.docx	award_type	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENGHARGAAN	11_Penghargaan.docx	employee_employment_status	employees.employment_status enum label
+PENGHARGAAN	11_Penghargaan.docx	employee_name	employees.name
+PENGHARGAAN	11_Penghargaan.docx	employee_nip	employees.nip
+PENGHARGAAN	11_Penghargaan.docx	employee_position	employees.position_id -> positions.name
+PENGHARGAAN	11_Penghargaan.docx	employee_rank	employees.rank
+PENGHARGAAN	11_Penghargaan.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+PENGHARGAAN	11_Penghargaan.docx	letter_number	letters.number (input surat)
+PENGHARGAAN	11_Penghargaan.docx	letter_subject	letters.subject (default proposals.subject)
+PENGHARGAAN	11_Penghargaan.docx	proposal_description	proposals.description
+PENGHARGAAN	11_Penghargaan.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+PENGHARGAAN	11_Penghargaan.docx	proposal_reference_number	proposals.reference_number
+PENGHARGAAN	11_Penghargaan.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENGHARGAAN	11_Penghargaan.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENGHARGAAN	11_Penghargaan.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENGHARGAAN	11_Penghargaan.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PENGHARGAAN	11_Penghargaan.docx	signer_capacity	authority_assignments.capacity
+PENGHARGAAN	11_Penghargaan.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+PENGHARGAAN	11_Penghargaan.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+PENGHARGAAN	11_Penghargaan.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+PENGHARGAAN	11_Penghargaan.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+PENGHARGAAN	11_Penghargaan.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	corrected_data_value	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	correction_reason	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	data_reference_document	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	employee_employment_status	employees.employment_status enum label
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	employee_name	employees.name
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	employee_nip	employees.nip
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	employee_position	employees.position_id -> positions.name
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	employee_rank	employees.rank
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	existing_data_value	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	letter_number	letters.number (input surat)
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	letter_subject	letters.subject (default proposals.subject)
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	proposal_description	proposals.description
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	proposal_reference_number	proposals.reference_number
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	signer_capacity	authority_assignments.capacity
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label
+PERUBAHAN-DATA	12_Pembaruan_Perbaikan_Data.docx	updated_data_element	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+LAINNYA	13_Usulan_Lainnya.docx	employee_employment_status	employees.employment_status enum label
+LAINNYA	13_Usulan_Lainnya.docx	employee_name	employees.name
+LAINNYA	13_Usulan_Lainnya.docx	employee_nip	employees.nip
+LAINNYA	13_Usulan_Lainnya.docx	employee_position	employees.position_id -> positions.name
+LAINNYA	13_Usulan_Lainnya.docx	employee_rank	employees.rank
+LAINNYA	13_Usulan_Lainnya.docx	expected_action	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+LAINNYA	13_Usulan_Lainnya.docx	letter_date	letters.letter_date (input surat; format Indonesia)
+LAINNYA	13_Usulan_Lainnya.docx	letter_number	letters.number (input surat)
+LAINNYA	13_Usulan_Lainnya.docx	letter_subject	letters.subject (default proposals.subject)
+LAINNYA	13_Usulan_Lainnya.docx	other_service_category	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+LAINNYA	13_Usulan_Lainnya.docx	proposal_description	proposals.description
+LAINNYA	13_Usulan_Lainnya.docx	proposal_origin_work_unit_name	proposals.origin_work_unit_id -> work_units.name
+LAINNYA	13_Usulan_Lainnya.docx	proposal_reference_number	proposals.reference_number
+LAINNYA	13_Usulan_Lainnya.docx	proposal_subject	proposals.subject
+LAINNYA	13_Usulan_Lainnya.docx	recipient_address	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+LAINNYA	13_Usulan_Lainnya.docx	recipient_institution	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+LAINNYA	13_Usulan_Lainnya.docx	recipient_name	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+LAINNYA	13_Usulan_Lainnya.docx	recipient_position	Metadata finalisasi surat: input terverifikasi + rujukan; tidak ada field transaksi terstruktur
+LAINNYA	13_Usulan_Lainnya.docx	request_background	Tidak terstruktur; kosong/opsional
+LAINNYA	13_Usulan_Lainnya.docx	request_detail	proposals.description
+LAINNYA	13_Usulan_Lainnya.docx	signer_capacity	authority_assignments.capacity
+LAINNYA	13_Usulan_Lainnya.docx	signer_name	authority_assignments.user_id -> users.employee.name atau users.name
+LAINNYA	13_Usulan_Lainnya.docx	signer_nip	authority_assignments.user_id -> users.employee.nip
+LAINNYA	13_Usulan_Lainnya.docx	signer_position	authority_assignments.user_id -> users.employee.position.name
+LAINNYA	13_Usulan_Lainnya.docx	supporting_documents_count	COUNT proposal_documents proposal_id
+LAINNYA	13_Usulan_Lainnya.docx	supporting_documents_summary	proposal_documents.label/original_name + verification_status label

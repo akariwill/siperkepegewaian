@@ -1,0 +1,19 @@
+/* Presentation-only refresh; no workflow or authorization changes. */
+:root{--v4-navy:#123958;--v4-blue:#17629a;--v4-line:#dce5ed;--v4-muted:#536579}
+.app-content{min-width:0;background:#f5f8fb}
+.app-content h1{color:var(--v4-navy);letter-spacing:-.025em;font-weight:700}
+.v4-kicker{font-size:.72rem;letter-spacing:.12em;font-weight:700;color:var(--v4-muted);margin-bottom:.4rem}
+.app-content .card{border:1px solid var(--v4-line);border-radius:14px;box-shadow:0 3px 12px rgba(20,49,80,.045)}
+.app-content .card-header{padding:1rem 1.2rem;border-bottom:1px solid var(--v4-line)}
+.v4-stat{position:relative;min-height:110px;gap:.35rem}
+.v4-stat i{position:absolute;right:1rem;top:1rem;font-size:1.25rem;color:var(--v4-blue);background:#eaf3fa;padding:.4rem .6rem;border-radius:10px}
+.v4-stat strong{font-size:1.8rem;font-weight:700;color:var(--v4-navy);line-height:1.2}
+.app-content .table thead th{background:#eff4f8;color:#334e68;font-size:.8rem;white-space:nowrap;vertical-align:middle}
+.app-content .table td{padding:.85rem .8rem;vertical-align:middle}
+.app-content .form-label{font-weight:600;color:#263c50}
+.app-content .form-control,.app-content .form-select{border-color:#cbd8e3;border-radius:8px;min-height:40px}
+.app-content .btn{border-radius:8px;font-weight:500}
+.app-content .btn:focus-visible,.app-sidebar a:focus-visible{outline:3px solid #4d9dd7;outline-offset:2px}
+.app-content .alert{border-radius:10px;overflow-wrap:anywhere}
+.app-sidebar .nav-link.active{font-weight:700}
+@media(max-width:991px){.app-content{padding:1rem!important}.v4-table td{min-width:110px}}

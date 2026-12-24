@@ -1,0 +1,5 @@
+@extends('layouts.app')
+@section('title', 'Profil')
+@section('content')
+<h1 class="h3 mb-4">Profil & Keamanan</h1><div class="row g-4"><div class="col-lg-5"><div class="card card-body"><h2 class="h6">Informasi Akun</h2><dl class="mb-0"><dt>Nama</dt><dd>{{ auth()->user()->name }}</dd><dt>Email</dt><dd>{{ auth()->user()->email }}</dd><dt>Role</dt><dd>{{ auth()->user()->roleLabel() }}</dd><dt>NIP</dt><dd>{{ auth()->user()->employee?->nip ?? '-' }}</dd></dl></div></div><div class="col-lg-7"><form method="POST" action="{{ route('profile.password.update') }}" class="card card-body">@csrf @method('PUT')<h2 class="h6">Ubah Kata Sandi</h2><label class="form-label">Kata Sandi Saat Ini</label><input type="password" name="current_password" class="form-control mb-3" required><label class="form-label">Kata Sandi Baru</label><input type="password" name="password" class="form-control mb-3" required><label class="form-label">Konfirmasi</label><input type="password" name="password_confirmation" class="form-control mb-3" required><button class="btn btn-primary align-self-start">Perbarui</button></form></div></div>
+@endsection

@@ -1,0 +1,5 @@
+@extends('layouts.app')
+@section('title', 'Kewenangan Pejabat')
+@section('content')
+<div class="d-flex justify-content-between mb-4"><h1 class="h3">Kewenangan Pejabat</h1><a href="{{ route('master.authorities.create') }}" class="btn btn-primary">Tambah</a></div><div class="card"><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Pejabat</th><th>Kapasitas</th><th>Jenis Usulan</th><th>Masa Berlaku</th><th>Aktif</th><th></th></tr></thead><tbody>@foreach($assignments as $item)<tr><td>{{ $item->user->name }}</td><td>{{ $item->capacity }}<small class="d-block text-secondary">{{ $item->legal_basis }}</small></td><td>{{ $item->proposalType?->name ?? 'Semua jenis' }}</td><td>{{ $item->starts_at->format('d-m-Y') }} s.d. {{ $item->ends_at?->format('d-m-Y') ?? 'seterusnya' }}</td><td>{{ $item->is_active ? 'Ya' : 'Tidak' }}</td><td><a href="{{ route('master.authorities.edit', $item) }}" class="btn btn-sm btn-outline-primary">Ubah</a></td></tr>@endforeach</tbody></table></div><div class="card-footer bg-white">{{ $assignments->links() }}</div></div>
+@endsection

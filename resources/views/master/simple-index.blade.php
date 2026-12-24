@@ -1,0 +1,6 @@
+@extends('layouts.app')
+@section('title', $title.' - '.config('app.name'))
+@section('content')
+<div class="d-flex justify-content-between align-items-center mb-4"><h1 class="h3 mb-0">{{ $title }}</h1><a href="{{ route($routeBase.'.create') }}" class="btn btn-primary">Tambah</a></div>
+<div class="card dashboard-card"><div class="table-responsive"><table class="table table-hover align-middle mb-0"><thead><tr>@foreach($columns as $label)<th>{{ $label }}</th>@endforeach<th></th></tr></thead><tbody>@forelse($items as $item)<tr>@foreach($columns as $key => $label)@php($value = data_get($item, $key))<td>@if($value instanceof \BackedEnum){{ method_exists($value, 'label') ? $value->label() : $value->value }}@elseif(is_bool($value))<span class="badge text-bg-{{ $value ? 'success' : 'secondary' }}">{{ $value ? 'Ya' : 'Tidak' }}</span>@elseif($value instanceof \DateTimeInterface){{ $value->format('d-m-Y') }}@else{{ $value ?? '-' }}@endif</td>@endforeach<td><a href="{{ route($routeBase.'.edit', $item) }}" class="btn btn-sm btn-outline-primary">Ubah</a></td></tr>@empty<tr><td colspan="{{ count($columns) + 1 }}" class="text-center text-secondary py-4">Belum ada data.</td></tr>@endforelse</tbody></table></div>@if($items->hasPages())<div class="card-footer bg-white">{{ $items->links() }}</div>@endif</div>
+@endsection
